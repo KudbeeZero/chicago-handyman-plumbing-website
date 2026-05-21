@@ -14,4 +14,11 @@
       "head_sampling_rate": 1
     }
   }
+{
+  "name": "chicago-handyman-plumbing",
+  "compatibility_date": "2026-05-21",
+  "assets": {
+    "directory": "src/frontend/dist"
+  }
+}
 }
