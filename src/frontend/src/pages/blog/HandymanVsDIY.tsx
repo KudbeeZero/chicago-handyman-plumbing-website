@@ -1,3 +1,10 @@
+import { PageHead } from "@/components/seo/PageHead";
+import {
+  getArticleSchema,
+  getBreadcrumbSchema,
+  getFAQSchema,
+} from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import { Calendar, CheckCircle, Phone, XCircle } from "lucide-react";
 
@@ -35,8 +42,26 @@ const grayZone = [
 ];
 
 export default function HandymanVsDIY() {
+  const seo = seoProps("/blog/handyman-vs-diy");
   return (
     <main>
+      <PageHead
+        {...seo}
+        schema={[
+          getArticleSchema({
+            headline: seo.title,
+            description: seo.description,
+            path: "/blog/handyman-vs-diy",
+            datePublished: "2026-01-10",
+          }),
+          getBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Blog", path: "/blog" },
+            { name: "Handyman vs DIY", path: "/blog/handyman-vs-diy" },
+          ]),
+          getFAQSchema(faqs.map((f) => ({ question: f.q, answer: f.a }))),
+        ]}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-16">
         <div className="max-w-4xl mx-auto px-4">
@@ -227,11 +252,11 @@ export default function HandymanVsDIY() {
             </div>
             <div className="flex flex-wrap gap-3">
               <a
-                href="tel:+17738669429"
+                href="tel:+17736477598"
                 className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-6 py-3 rounded-full font-bold transition-all"
               >
                 <Phone className="h-4 w-4" />
-                (773) 866-9429
+                (773) 647-7598
               </a>
               <Link
                 to="/contact"

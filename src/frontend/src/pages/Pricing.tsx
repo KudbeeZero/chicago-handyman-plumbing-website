@@ -1,3 +1,6 @@
+import { PageHead } from "@/components/seo/PageHead";
+import { getBreadcrumbSchema } from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import { AlertTriangle, CheckCircle, Phone } from "lucide-react";
 
@@ -51,6 +54,13 @@ const pricingTiers = [
 export default function Pricing() {
   return (
     <main>
+      <PageHead
+        {...seoProps("/pricing")}
+        schema={getBreadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Pricing", path: "/pricing" },
+        ])}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">
@@ -159,7 +169,7 @@ export default function Pricing() {
                 quote.
               </p>
               <a
-                href="tel:+17738669429"
+                href="tel:+17736477598"
                 className="inline-flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-5 py-2.5 rounded-full font-semibold text-sm mt-4 transition-all"
               >
                 <Phone className="h-4 w-4" />

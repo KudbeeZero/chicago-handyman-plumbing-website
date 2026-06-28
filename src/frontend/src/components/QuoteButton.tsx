@@ -39,7 +39,7 @@ export default function QuoteButton({
 
   if (phone) {
     return (
-      <a href="tel:+17738669429" className={classes}>
+      <a href="tel:+17736477598" className={classes}>
         <Phone className="h-4 w-4" />
         {children || "Call Now"}
       </a>

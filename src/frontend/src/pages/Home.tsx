@@ -1,5 +1,8 @@
 import ContactForm from "@/components/forms/ContactForm";
+import { PageHead } from "@/components/seo/PageHead";
 import { useBookingModal } from "@/hooks/useBookingModal";
+import { getLocalBusinessSchema, getWebSiteSchema } from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import {
   AlertTriangle,
@@ -127,6 +130,14 @@ export default function Home() {
 
   return (
     <div className="min-h-screen">
+      <PageHead
+        {...seoProps("/")}
+        schema={[getLocalBusinessSchema(), getWebSiteSchema()]}
+      />
+      <h1 className="sr-only">
+        Chicago Handyman &amp; Plumbing Services — 24/7 Emergency Plumber on the
+        Northwest Side | I Got A Dom
+      </h1>
       {/* Hero Section */}
       <section
         className="relative w-full bg-brand-navy-900"

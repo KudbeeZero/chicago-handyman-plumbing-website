@@ -1,10 +1,17 @@
+import { PageHead } from "@/components/seo/PageHead";
+import {
+  getArticleSchema,
+  getBreadcrumbSchema,
+  getFAQSchema,
+} from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import { Calendar, CheckCircle, Phone } from "lucide-react";
 
 const faqs = [
   {
     q: "What should I do first in a plumbing emergency?",
-    a: "Locate and turn off your main water shut-off valve immediately. This stops water flow and limits damage. Then call (773) 866-9429 for emergency plumbing service.",
+    a: "Locate and turn off your main water shut-off valve immediately. This stops water flow and limits damage. Then call (773) 647-7598 for emergency plumbing service.",
   },
   {
     q: "Where is the main water shut-off valve in a Chicago home?",
@@ -12,7 +19,7 @@ const faqs = [
   },
   {
     q: "Can I use my plumbing during a sewer backup?",
-    a: "No. Stop using all water immediately during a sewer backup. Running water will make the backup worse. Call (773) 866-9429 right away.",
+    a: "No. Stop using all water immediately during a sewer backup. Running water will make the backup worse. Call (773) 647-7598 right away.",
   },
 ];
 
@@ -40,8 +47,29 @@ const steps = [
 ];
 
 export default function PlumbingEmergency() {
+  const seo = seoProps("/blog/plumbing-emergency-chicago");
   return (
     <main>
+      <PageHead
+        {...seo}
+        schema={[
+          getArticleSchema({
+            headline: seo.title,
+            description: seo.description,
+            path: "/blog/plumbing-emergency-chicago",
+            datePublished: "2025-11-15",
+          }),
+          getBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Blog", path: "/blog" },
+            {
+              name: "Plumbing Emergency Guide",
+              path: "/blog/plumbing-emergency-chicago",
+            },
+          ]),
+          getFAQSchema(faqs.map((f) => ({ question: f.q, answer: f.a }))),
+        ]}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-16">
         <div className="max-w-4xl mx-auto px-4">
@@ -101,11 +129,11 @@ export default function PlumbingEmergency() {
               Call us immediately — available 24/7 in Chicago.
             </p>
             <a
-              href="tel:+17738669429"
+              href="tel:+17736477598"
               className="inline-flex items-center gap-2 bg-white text-brand-orange-600 hover:bg-orange-50 px-8 py-3.5 rounded-full font-bold text-lg transition-all"
             >
               <Phone className="h-5 w-5" />
-              (773) 866-9429
+              (773) 647-7598
             </a>
           </div>
 
@@ -208,11 +236,11 @@ export default function PlumbingEmergency() {
             </div>
             <div className="flex flex-wrap gap-3">
               <a
-                href="tel:+17738669429"
+                href="tel:+17736477598"
                 className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-6 py-3 rounded-full font-bold transition-all"
               >
                 <Phone className="h-4 w-4" />
-                (773) 866-9429
+                (773) 647-7598
               </a>
               <Link
                 to="/contact"

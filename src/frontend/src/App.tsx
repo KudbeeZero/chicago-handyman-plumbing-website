@@ -161,17 +161,17 @@ const blogRoute = createRoute({
 });
 const blogEmergencyRoute = createRoute({
   getParentRoute: () => rootRoute,
-  path: "/blog/plumbing-emergency",
+  path: "/blog/plumbing-emergency-chicago",
   component: PlumbingEmergency,
 });
 const blogSewerRoute = createRoute({
   getParentRoute: () => rootRoute,
-  path: "/blog/sewer-problems",
+  path: "/blog/sewer-problems-older-chicago-homes",
   component: SewerProblems,
 });
 const blogSeasonalRoute = createRoute({
   getParentRoute: () => rootRoute,
-  path: "/blog/seasonal-maintenance",
+  path: "/blog/seasonal-home-maintenance-chicago",
   component: SeasonalMaintenance,
 });
 const blogHandymanRoute = createRoute({
@@ -181,7 +181,7 @@ const blogHandymanRoute = createRoute({
 });
 const blogWinterRoute = createRoute({
   getParentRoute: () => rootRoute,
-  path: "/blog/winter-plumbing",
+  path: "/blog/chicago-winter-plumbing",
   component: WinterPlumbing,
 });
 const notFoundRoute = createRoute({

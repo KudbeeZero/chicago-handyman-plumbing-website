@@ -1,3 +1,6 @@
+import { PageHead } from "@/components/seo/PageHead";
+import { getBreadcrumbSchema } from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import { Calendar, ChevronRight, Clock, Tag } from "lucide-react";
 
@@ -10,7 +13,7 @@ const posts = [
     category: "Emergency Plumbing",
     excerpt:
       "A burst pipe at 2am is every homeowner's nightmare. Here's exactly what to do — and what not to do — when a plumbing emergency strikes your Chicago home.",
-    href: "/blog/plumbing-emergency",
+    href: "/blog/plumbing-emergency-chicago",
   },
   {
     slug: "sewer-problems",
@@ -20,7 +23,7 @@ const posts = [
     category: "Plumbing & Sewer",
     excerpt:
       "Chicago's aging housing stock means sewer problems are common. Learn the warning signs of root intrusion, pipe deterioration, and combined sewer overflows.",
-    href: "/blog/sewer-problems",
+    href: "/blog/sewer-problems-older-chicago-homes",
   },
   {
     slug: "seasonal-maintenance",
@@ -30,7 +33,7 @@ const posts = [
     category: "Home Maintenance",
     excerpt:
       "Chicago's extreme seasons demand year-round home maintenance. This checklist covers spring, summer, fall, and winter tasks to keep your home in top shape.",
-    href: "/blog/seasonal-maintenance",
+    href: "/blog/seasonal-home-maintenance-chicago",
   },
   {
     slug: "handyman-vs-diy",
@@ -50,7 +53,7 @@ const posts = [
     category: "Seasonal Tips",
     excerpt:
       "Chicago winters are brutal on pipes. Learn how to prevent frozen pipes, protect vulnerable plumbing, and what to do if disaster strikes.",
-    href: "/blog/winter-plumbing",
+    href: "/blog/chicago-winter-plumbing",
   },
 ];
 
@@ -65,6 +68,13 @@ const categoryColors: Record<string, string> = {
 export default function Blog() {
   return (
     <main>
+      <PageHead
+        {...seoProps("/blog")}
+        schema={getBreadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Blog", path: "/blog" },
+        ])}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">

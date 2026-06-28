@@ -1,3 +1,10 @@
+import { PageHead } from "@/components/seo/PageHead";
+import {
+  getBreadcrumbSchema,
+  getFAQSchema,
+  getServiceSchema,
+} from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import { AlertTriangle, CheckCircle, Clock, Phone, Shield } from "lucide-react";
 
@@ -26,8 +33,28 @@ const faqs = [
 ];
 
 export default function EmergencyPlumbing() {
+  const seo = seoProps("/services/emergency-plumbing");
   return (
     <main>
+      <PageHead
+        {...seo}
+        schema={[
+          getServiceSchema(
+            "Emergency Plumbing",
+            seo.description,
+            "/services/emergency-plumbing",
+          ),
+          getBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Services", path: "/services" },
+            {
+              name: "Emergency Plumbing",
+              path: "/services/emergency-plumbing",
+            },
+          ]),
+          getFAQSchema(faqs.map((f) => ({ question: f.q, answer: f.a }))),
+        ]}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-20">
         <div className="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
@@ -47,11 +74,11 @@ export default function EmergencyPlumbing() {
             </p>
             <div className="flex flex-wrap gap-3">
               <a
-                href="tel:+17738669429"
+                href="tel:+17736477598"
                 className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-7 py-3.5 rounded-full font-bold text-base transition-all shadow-brand-md"
               >
                 <Phone className="h-5 w-5" />
-                Call Now — (773) 866-9429
+                Call Now — (773) 647-7598
               </a>
               <Link
                 to="/contact"
@@ -153,11 +180,11 @@ export default function EmergencyPlumbing() {
             answers 24/7.
           </p>
           <a
-            href="tel:+17738669429"
+            href="tel:+17736477598"
             className="inline-flex items-center gap-3 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-10 py-4 rounded-full font-black text-xl transition-all shadow-brand-lg"
           >
             <Phone className="h-6 w-6" />
-            (773) 866-9429
+            (773) 647-7598
           </a>
         </div>
       </section>

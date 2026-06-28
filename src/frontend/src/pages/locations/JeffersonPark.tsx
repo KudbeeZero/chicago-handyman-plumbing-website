@@ -1,3 +1,10 @@
+import { PageHead } from "@/components/seo/PageHead";
+import {
+  getBreadcrumbSchema,
+  getFAQSchema,
+  getServiceSchema,
+} from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import { AlertTriangle, CheckCircle, MapPin, Phone } from "lucide-react";
 
@@ -13,11 +20,11 @@ const services = [
 const faqs = [
   {
     q: "Do you serve Jefferson Park for plumbing and handyman work?",
-    a: "Yes. We serve all of Jefferson Park for plumbing, handyman, painting, cleaning, and power washing services. Call (773) 866-9429.",
+    a: "Yes. We serve all of Jefferson Park for plumbing, handyman, painting, cleaning, and power washing services. Call (773) 647-7598.",
   },
   {
     q: "Is 24/7 emergency plumbing available in Jefferson Park?",
-    a: "Yes. We provide 24/7 emergency plumbing service in Jefferson Park. Call (773) 866-9429 any time.",
+    a: "Yes. We provide 24/7 emergency plumbing service in Jefferson Park. Call (773) 647-7598 any time.",
   },
   {
     q: "How quickly can you respond to a Jefferson Park emergency?",
@@ -26,8 +33,26 @@ const faqs = [
 ];
 
 export default function JeffersonPark() {
+  const seo = seoProps("/service-areas/jefferson-park");
   return (
     <main>
+      <PageHead
+        {...seo}
+        schema={[
+          getServiceSchema(
+            "Handyman & Plumbing in Jefferson Park",
+            seo.description,
+            "/service-areas/jefferson-park",
+            "Jefferson Park, Chicago, IL",
+          ),
+          getBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Service Areas", path: "/service-areas" },
+            { name: "Jefferson Park", path: "/service-areas/jefferson-park" },
+          ]),
+          getFAQSchema(faqs.map((f) => ({ question: f.q, answer: f.a }))),
+        ]}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-16">
         <div className="max-w-4xl mx-auto px-4">
@@ -45,11 +70,11 @@ export default function JeffersonPark() {
           </p>
           <div className="flex flex-wrap gap-3">
             <a
-              href="tel:+17738669429"
+              href="tel:+17736477598"
               className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-7 py-3.5 rounded-full font-bold text-base transition-all"
             >
               <Phone className="h-5 w-5" />
-              Call (773) 866-9429
+              Call (773) 647-7598
             </a>
             <Link
               to="/contact"
@@ -100,7 +125,7 @@ export default function JeffersonPark() {
               </div>
             </div>
             <a
-              href="tel:+17738669429"
+              href="tel:+17736477598"
               className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-6 py-3 rounded-full font-bold text-sm transition-all shrink-0"
             >
               <Phone className="h-4 w-4" />
@@ -143,11 +168,11 @@ export default function JeffersonPark() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="tel:+17738669429"
+              href="tel:+17736477598"
               className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-all"
             >
               <Phone className="h-5 w-5" />
-              (773) 866-9429
+              (773) 647-7598
             </a>
             <Link
               to="/contact"

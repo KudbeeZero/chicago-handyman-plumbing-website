@@ -1,3 +1,6 @@
+import { PageHead } from "@/components/seo/PageHead";
+import { getBreadcrumbSchema } from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight, MapPin, Phone } from "lucide-react";
 
@@ -55,6 +58,13 @@ const areas = [
 export default function ServiceAreasHub() {
   return (
     <main>
+      <PageHead
+        {...seoProps("/service-areas")}
+        schema={getBreadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Service Areas", path: "/service-areas" },
+        ])}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">
@@ -107,11 +117,11 @@ export default function ServiceAreasHub() {
             neighborhood.
           </p>
           <a
-            href="tel:+17738669429"
+            href="tel:+17736477598"
             className="inline-flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-all"
           >
             <Phone className="h-5 w-5" />
-            (773) 866-9429
+            (773) 647-7598
           </a>
         </div>
       </section>
