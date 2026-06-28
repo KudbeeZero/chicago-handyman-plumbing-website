@@ -1,9 +1,16 @@
+import { PageHead } from "@/components/seo/PageHead";
 import { Link } from "@tanstack/react-router";
 import { ArrowLeft, Home, Phone, Wrench } from "lucide-react";
 
 export default function NotFound() {
   return (
     <main className="min-h-screen bg-gray-50 flex items-center justify-center px-4">
+      <PageHead
+        title="Page Not Found | I Got A Dom"
+        description="The page you're looking for can't be found. Return to I Got A Dom for Chicago handyman and plumbing services."
+        path="/404"
+        noindex
+      />
       <div className="max-w-lg w-full text-center">
         <div className="text-8xl font-heading font-black text-brand-orange-500 mb-4">
           404
@@ -31,7 +38,7 @@ export default function NotFound() {
             Our Services
           </Link>
           <a
-            href="tel:+17738669429"
+            href="tel:+17736477598"
             className="flex items-center justify-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-6 py-3 rounded-full font-bold transition-all"
           >
             <Phone className="h-4 w-4" />

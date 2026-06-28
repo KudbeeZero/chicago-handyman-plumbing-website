@@ -1,3 +1,6 @@
+import { PageHead } from "@/components/seo/PageHead";
+import { getBreadcrumbSchema } from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import {
   AlertTriangle,
@@ -88,6 +91,13 @@ const services = [
 export default function ServicesHub() {
   return (
     <main>
+      <PageHead
+        {...seoProps("/services")}
+        schema={getBreadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Services", path: "/services" },
+        ])}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">

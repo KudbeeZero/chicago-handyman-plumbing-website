@@ -1,4 +1,10 @@
 import ContactForm from "@/components/forms/ContactForm";
+import { PageHead } from "@/components/seo/PageHead";
+import {
+  getBreadcrumbSchema,
+  getLocalBusinessSchema,
+} from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { AlertTriangle, Clock, Mail, MapPin, Phone } from "lucide-react";
 
 const hours = [
@@ -10,6 +16,16 @@ const hours = [
 export default function Contact() {
   return (
     <main>
+      <PageHead
+        {...seoProps("/contact")}
+        schema={[
+          getLocalBusinessSchema(),
+          getBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Contact", path: "/contact" },
+          ]),
+        ]}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">
@@ -30,11 +46,11 @@ export default function Contact() {
             Plumbing Emergency? We respond 24/7.
           </div>
           <a
-            href="tel:+17738669429"
+            href="tel:+17736477598"
             className="flex items-center gap-2 bg-white text-brand-orange-600 hover:bg-orange-50 px-6 py-2.5 rounded-full font-bold text-sm transition-all"
           >
             <Phone className="h-4 w-4" />
-            Call (773) 866-9429 Now
+            Call (773) 647-7598 Now
           </a>
         </div>
       </section>
@@ -50,7 +66,7 @@ export default function Contact() {
 
             <div className="flex flex-col gap-4 mb-8">
               <a
-                href="tel:+17738669429"
+                href="tel:+17736477598"
                 className="flex items-center gap-4 bg-white rounded-2xl p-5 shadow-navy-sm border border-gray-100 hover:border-brand-orange-300 transition-all group"
               >
                 <div className="bg-brand-orange-50 rounded-xl p-3 shrink-0">
@@ -61,7 +77,7 @@ export default function Contact() {
                     Phone
                   </div>
                   <div className="text-brand-navy-900 font-bold text-lg group-hover:text-brand-orange-600 transition-colors">
-                    (773) 866-9429
+                    (773) 647-7598
                   </div>
                 </div>
               </a>

@@ -1,3 +1,10 @@
+import { PageHead } from "@/components/seo/PageHead";
+import {
+  getBreadcrumbSchema,
+  getFAQSchema,
+  getServiceSchema,
+} from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import { AlertTriangle, CheckCircle, MapPin, Phone } from "lucide-react";
 
@@ -19,7 +26,7 @@ const faqs = [
   },
   {
     q: "How fast can you respond to a Dunning emergency?",
-    a: "Being based in Dunning means we can often respond to local emergencies faster than anyone else. Call (773) 866-9429 and we'll get to you as quickly as possible.",
+    a: "Being based in Dunning means we can often respond to local emergencies faster than anyone else. Call (773) 647-7598 and we'll get to you as quickly as possible.",
   },
   {
     q: "Do you work on the older homes in Dunning?",
@@ -28,8 +35,26 @@ const faqs = [
 ];
 
 export default function Dunning() {
+  const seo = seoProps("/service-areas/dunning");
   return (
     <main>
+      <PageHead
+        {...seo}
+        schema={[
+          getServiceSchema(
+            "Handyman & Plumbing in Dunning",
+            seo.description,
+            "/service-areas/dunning",
+            "Dunning, Chicago, IL",
+          ),
+          getBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Service Areas", path: "/service-areas" },
+            { name: "Dunning", path: "/service-areas/dunning" },
+          ]),
+          getFAQSchema(faqs.map((f) => ({ question: f.q, answer: f.a }))),
+        ]}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-16">
         <div className="max-w-4xl mx-auto px-4">
@@ -47,11 +72,11 @@ export default function Dunning() {
           </p>
           <div className="flex flex-wrap gap-3">
             <a
-              href="tel:+17738669429"
+              href="tel:+17736477598"
               className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-7 py-3.5 rounded-full font-bold text-base transition-all"
             >
               <Phone className="h-5 w-5" />
-              Call (773) 866-9429
+              Call (773) 647-7598
             </a>
             <Link
               to="/contact"
@@ -103,7 +128,7 @@ export default function Dunning() {
               </div>
             </div>
             <a
-              href="tel:+17738669429"
+              href="tel:+17736477598"
               className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-6 py-3 rounded-full font-bold text-sm transition-all shrink-0"
             >
               <Phone className="h-4 w-4" />
@@ -146,11 +171,11 @@ export default function Dunning() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="tel:+17738669429"
+              href="tel:+17736477598"
               className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-all"
             >
               <Phone className="h-5 w-5" />
-              (773) 866-9429
+              (773) 647-7598
             </a>
             <Link
               to="/contact"

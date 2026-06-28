@@ -1,9 +1,12 @@
+import { PageHead } from "@/components/seo/PageHead";
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { getBreadcrumbSchema, getFAQSchema } from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import { Phone } from "lucide-react";
 
@@ -88,20 +91,22 @@ const faqCategories = [
 ];
 
 export default function FAQ() {
-  const faqSchema = JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqCategories.flatMap(({ faqs }) =>
-      faqs.map(({ q, a }) => ({
-        "@type": "Question",
-        name: q,
-        acceptedAnswer: { "@type": "Answer", text: a },
-      })),
-    ),
-  });
+  const faqItems = faqCategories.flatMap(({ faqs }) =>
+    faqs.map(({ q, a }) => ({ question: q, answer: a })),
+  );
 
   return (
     <main>
+      <PageHead
+        {...seoProps("/faq")}
+        schema={[
+          getFAQSchema(faqItems),
+          getBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "FAQ", path: "/faq" },
+          ]),
+        ]}
+      />
       <section className="bg-brand-navy-900 py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h1 className="text-4xl lg:text-5xl font-heading font-black text-white mb-4">
@@ -174,12 +179,6 @@ export default function FAQ() {
           </div>
         </div>
       </section>
-
-      {/* biome-ignore lint/security/noDangerouslySetInnerHtml: intentional JSON-LD schema injection */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: faqSchema }}
-      />
     </main>
   );
 }

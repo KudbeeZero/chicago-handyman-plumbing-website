@@ -1,0 +1,164 @@
+{
+  "siteUrl": "https://igotadom.com",
+  "siteName": "I Got A Dom",
+  "siteTagline": "Chicago Handyman & Plumbing",
+  "defaultOgImage": "/og-image.dim_1200x630.png",
+  "logo": "/assets/generated/logo.dim_400x400.png",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Chicago Handyman & Plumbing | I Got A Dom",
+      "description": "I Got A Dom delivers 24/7 emergency plumbing, drain cleaning, leak repair, and handyman services across Chicago's Northwest Side. Honest pricing — call (773) 647-7598."
+    },
+    {
+      "path": "/services",
+      "title": "Handyman & Plumbing Services in Chicago | I Got A Dom",
+      "description": "Explore I Got A Dom's plumbing and handyman services in Chicago — emergency plumbing, drain cleaning, leak repair, painting, power washing and more. Free estimates."
+    },
+    {
+      "path": "/services/emergency-plumbing",
+      "title": "Emergency Plumber Chicago (24/7) | I Got A Dom",
+      "description": "Burst pipe, flooding, or sewage backup? I Got A Dom provides 24/7 emergency plumbing across Chicago's Northwest Side with 60–90 minute response. Call (773) 647-7598."
+    },
+    {
+      "path": "/services/plumbing-sewer",
+      "title": "Plumbing & Sewer Repair Chicago | I Got A Dom",
+      "description": "Professional plumbing installation and sewer line repair in Chicago. I Got A Dom handles pipe upgrades, sewer rodding, and full plumbing systems. Free quotes."
+    },
+    {
+      "path": "/services/drain-cleaning",
+      "title": "Drain Cleaning Chicago | I Got A Dom Plumbing",
+      "description": "Clogged drain or slow sink? I Got A Dom clears kitchen, bathroom, and main sewer line drains across Chicago's Northwest Side. Same-day service available."
+    },
+    {
+      "path": "/services/leak-repair",
+      "title": "Leak Detection & Repair Chicago | I Got A Dom",
+      "description": "Fast water leak detection and repair in Chicago. I Got A Dom fixes pipe leaks, dripping faucets, and hidden leaks before they cause costly damage. Free estimates."
+    },
+    {
+      "path": "/services/handyman",
+      "title": "Handyman Services Chicago | I Got A Dom",
+      "description": "Trusted Chicago handyman for repairs, installations, and home improvements. I Got A Dom does drywall, fixtures, mounting, carpentry and more. Honest pricing."
+    },
+    {
+      "path": "/services/painting",
+      "title": "Interior & Exterior Painting Chicago | I Got A Dom",
+      "description": "Professional interior and exterior painting in Chicago. I Got A Dom delivers clean prep, smooth finishes, and tidy cleanup for homes and condos. Free quote."
+    },
+    {
+      "path": "/services/cleaning",
+      "title": "Home Cleaning Services Chicago | I Got A Dom",
+      "description": "Deep cleaning, move-in/move-out, and recurring home cleaning across Chicago's Northwest Side. I Got A Dom leaves your home spotless. Book your clean today."
+    },
+    {
+      "path": "/services/power-washing",
+      "title": "Power Washing Chicago | I Got A Dom",
+      "description": "High-pressure power washing for driveways, siding, decks, and patios in Chicago. I Got A Dom restores curb appeal fast. Free estimates — call (773) 647-7598."
+    },
+    {
+      "path": "/service-areas",
+      "title": "Service Areas — Chicago Northwest Side | I Got A Dom",
+      "description": "I Got A Dom serves Dunning, Portage Park, Irving Park, Jefferson Park, Norwood Park, Norridge, Belmont Cragin, and Elmwood Park. Find your neighborhood."
+    },
+    {
+      "path": "/service-areas/dunning",
+      "title": "Dunning Handyman & Plumber | I Got A Dom",
+      "description": "Local handyman and plumbing services in Dunning, Chicago. I Got A Dom is based in Dunning — fast response for plumbing, drains, leaks, and home repairs."
+    },
+    {
+      "path": "/service-areas/portage-park",
+      "title": "Portage Park Handyman & Plumber | I Got A Dom",
+      "description": "Handyman and plumbing services in Portage Park, Chicago. I Got A Dom repairs bungalows and two-flats with fast, honest service. Call (773) 647-7598."
+    },
+    {
+      "path": "/service-areas/irving-park",
+      "title": "Irving Park Handyman & Plumber | I Got A Dom",
+      "description": "Reliable handyman and plumbing in Irving Park, Chicago. I Got A Dom handles emergency plumbing, drain cleaning, leak repair, and home fixes. Free estimates."
+    },
+    {
+      "path": "/service-areas/jefferson-park",
+      "title": "Jefferson Park Handyman & Plumber | I Got A Dom",
+      "description": "Handyman and plumbing services in Jefferson Park, Chicago. I Got A Dom offers 24/7 emergency plumbing, drain cleaning, and home repairs. Call today."
+    },
+    {
+      "path": "/service-areas/norwood-park",
+      "title": "Norwood Park Handyman & Plumber | I Got A Dom",
+      "description": "Trusted handyman and plumber in Norwood Park, Chicago. I Got A Dom provides plumbing, drain cleaning, leak repair, and handyman work with honest pricing."
+    },
+    {
+      "path": "/service-areas/norridge",
+      "title": "Norridge Handyman & Plumber | I Got A Dom",
+      "description": "Handyman and plumbing services in Norridge, IL. I Got A Dom delivers fast emergency plumbing, drain cleaning, and home repairs nearby. Free estimates."
+    },
+    {
+      "path": "/service-areas/belmont-cragin",
+      "title": "Belmont Cragin Handyman & Plumber | I Got A Dom",
+      "description": "Local handyman and plumbing in Belmont Cragin, Chicago. I Got A Dom handles emergency plumbing, drains, leaks, and repairs with honest pricing. Call now."
+    },
+    {
+      "path": "/service-areas/elmwood-park",
+      "title": "Elmwood Park Handyman & Plumber | I Got A Dom",
+      "description": "Handyman and plumbing services in Elmwood Park, IL. I Got A Dom offers fast plumbing, drain cleaning, leak repair, and home improvements. Free quotes."
+    },
+    {
+      "path": "/pricing",
+      "title": "Pricing — Handyman & Plumbing Chicago | I Got A Dom",
+      "description": "Transparent, upfront pricing for plumbing and handyman services in Chicago. No surprise fees — I Got A Dom quotes before work begins. See our rates."
+    },
+    {
+      "path": "/about",
+      "title": "About I Got A Dom | Chicago Handyman & Plumber",
+      "description": "Meet Dom — a Chicago handyman and plumber with 15+ years of experience serving the Northwest Side with honest, reliable, high-quality work. Learn our story."
+    },
+    {
+      "path": "/contact",
+      "title": "Contact I Got A Dom | Chicago Handyman & Plumbing",
+      "description": "Contact I Got A Dom for plumbing and handyman service in Chicago. Call (773) 647-7598, email dom@igotadom.com, or request a free quote online. 24/7 emergency."
+    },
+    {
+      "path": "/faq",
+      "title": "FAQ — Handyman & Plumbing Chicago | I Got A Dom",
+      "description": "Answers to common questions about I Got A Dom's plumbing and handyman services in Chicago — pricing, scheduling, emergency response, and service areas."
+    },
+    {
+      "path": "/blog",
+      "title": "Blog — Plumbing & Home Tips Chicago | I Got A Dom",
+      "description": "Practical plumbing and home maintenance tips for Chicago homeowners from I Got A Dom — winter prep, sewer care, emergencies, and DIY-vs-pro advice."
+    },
+    {
+      "path": "/blog/plumbing-emergency-chicago",
+      "title": "What to Do in a Plumbing Emergency in Chicago | I Got A Dom",
+      "description": "A step-by-step guide to handling a plumbing emergency in Chicago — shut-off valves, burst pipes, and when to call a 24/7 plumber. Tips from I Got A Dom.",
+      "type": "article",
+      "datePublished": "2025-11-15"
+    },
+    {
+      "path": "/blog/sewer-problems-older-chicago-homes",
+      "title": "Sewer Problems in Older Chicago Homes | I Got A Dom",
+      "description": "Why older Chicago homes get sewer backups — tree roots, clay pipes, and aging lines — plus how to prevent them. Expert advice from I Got A Dom.",
+      "type": "article",
+      "datePublished": "2025-12-01"
+    },
+    {
+      "path": "/blog/seasonal-home-maintenance-chicago",
+      "title": "Seasonal Home Maintenance Checklist Chicago | I Got A Dom",
+      "description": "A season-by-season home maintenance checklist for Chicago homeowners — plumbing, drains, and exterior care to prevent costly repairs. From I Got A Dom.",
+      "type": "article",
+      "datePublished": "2025-12-20"
+    },
+    {
+      "path": "/blog/handyman-vs-diy",
+      "title": "Handyman vs DIY: When to Call a Pro | I Got A Dom",
+      "description": "Should you DIY or hire a handyman? Learn which Chicago home projects are safe to tackle yourself and which need a pro. Honest guidance from I Got A Dom.",
+      "type": "article",
+      "datePublished": "2026-01-10"
+    },
+    {
+      "path": "/blog/chicago-winter-plumbing",
+      "title": "Chicago Winter Plumbing: Prevent Frozen Pipes | I Got A Dom",
+      "description": "Protect your Chicago home this winter — prevent frozen and burst pipes with expert tips from I Got A Dom. Know the warning signs before disaster strikes.",
+      "type": "article",
+      "datePublished": "2026-01-25"
+    }
+  ]
+}

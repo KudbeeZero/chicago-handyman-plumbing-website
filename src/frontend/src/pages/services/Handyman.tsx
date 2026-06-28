@@ -1,3 +1,10 @@
+import { PageHead } from "@/components/seo/PageHead";
+import {
+  getBreadcrumbSchema,
+  getFAQSchema,
+  getServiceSchema,
+} from "@/utils/schemaData";
+import { seoProps } from "@/utils/seo";
 import { Link } from "@tanstack/react-router";
 import { CheckCircle, Phone, Wrench } from "lucide-react";
 
@@ -32,8 +39,25 @@ const faqs = [
 ];
 
 export default function Handyman() {
+  const seo = seoProps("/services/handyman");
   return (
     <main>
+      <PageHead
+        {...seo}
+        schema={[
+          getServiceSchema(
+            "Handyman Services",
+            seo.description,
+            "/services/handyman",
+          ),
+          getBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Services", path: "/services" },
+            { name: "Handyman Services", path: "/services/handyman" },
+          ]),
+          getFAQSchema(faqs.map((f) => ({ question: f.q, answer: f.a }))),
+        ]}
+      />
       {/* Hero */}
       <section className="bg-brand-navy-900 py-20">
         <div className="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
@@ -48,11 +72,11 @@ export default function Handyman() {
             </p>
             <div className="flex flex-wrap gap-3">
               <a
-                href="tel:+17738669429"
+                href="tel:+17736477598"
                 className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-7 py-3.5 rounded-full font-bold text-base transition-all shadow-brand-md"
               >
                 <Phone className="h-5 w-5" />
-                Call (773) 866-9429
+                Call (773) 647-7598
               </a>
               <Link
                 to="/contact"
@@ -127,11 +151,11 @@ export default function Handyman() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="tel:+17738669429"
+              href="tel:+17736477598"
               className="flex items-center gap-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-all"
             >
               <Phone className="h-5 w-5" />
-              (773) 866-9429
+              (773) 647-7598
             </a>
             <Link
               to="/contact"
